@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1762606314 source:/home/sujith/Documents/shell/main.cpp
+	<iostream>
+	<string>
+	<vector>
+	<cstring>
+	<sstream>
+	<sys/types.h>
+	<sys/wait.h>
+	<unistd.h>
+	<cstdlib>
+
+1762606600 source:/home/sujith/Documents/shell/subroutines/ls.cpp
+	"../libs/ls.h"
+	<iostream>
+
+1762606493 /home/sujith/Documents/shell/libs/ls.h
+	<vector>
+	<string>
+
